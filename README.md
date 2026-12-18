@@ -22,6 +22,7 @@ Specific configuration that must be seen :
 {
   "config": {
     ...
+    "shutting-down-cron": "${minetestShuttingDownCron}",
     "minetest-download": "${minetestDownload}",
     "minetest-link": "${minetestLink}",
     "minetest-wiki": "${minetestWiki}",
@@ -35,6 +36,7 @@ Specific configuration that must be seen :
 
 In your springboard, you must include these variables :
 <pre>
+minetestShuttingDownCron = ${String} (cron expression of the task that shuts down running worlds, e.g. 0 0 2 * * ? *)
 minetestDownload = ${String}
 minetestLink = ${String}
 minetestWiki = ${String}
